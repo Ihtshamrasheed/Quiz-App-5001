@@ -1,0 +1,621 @@
+{
+    "Python Basics": {
+        "questions": [
+            {
+                "question": "What is the output of `print(2 ** 3)`?",
+                "options": [
+                    "6",
+                    "8",
+                    "9",
+                    "12"
+                ],
+                "answer": "8"
+            },
+            {
+                "question": "Which keyword is used to define a function in Python?",
+                "options": [
+                    "func",
+                    "def",
+                    "function",
+                    "define"
+                ],
+                "answer": "def"
+            },
+            {
+                "question": "Python is a statically typed language.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "What does the `len()` function do?",
+                "options": [
+                    "Returns the length of an object",
+                    "Converts to lowercase",
+                    "Returns a new list"
+                ],
+                "answer": "Returns the length of an object"
+            },
+            {
+                "question": "Which of the following is NOT a core data type in Python?",
+                "options": [
+                    "List",
+                    "Dictionary",
+                    "Tuple",
+                    "Class"
+                ],
+                "answer": "Class"
+            },
+            {
+                "question": "How do you start a single-line comment in Python?",
+                "options": [
+                    "//",
+                    "#",
+                    "/*",
+                    "<!--"
+                ],
+                "answer": "#"
+            },
+            {
+                "question": "What is the correct file extension for Python files?",
+                "options": [
+                    ".pyth",
+                    ".pt",
+                    ".py",
+                    ".p"
+                ],
+                "answer": ".py"
+            },
+            {
+                "question": "Which method removes whitespace from the beginning and end of a string?",
+                "options": [
+                    "strip()",
+                    "trim()",
+                    "len()",
+                    "ptrim()"
+                ],
+                "answer": "strip()"
+            },
+            {
+                "question": "Which operator is used for exponentiation?",
+                "options": [
+                    "^",
+                    "**",
+                    "*",
+                    "!"
+                ],
+                "answer": "**"
+            },
+            {
+                "question": "What is the result of `10 / 2` in Python 3?",
+                "options": [
+                    "5",
+                    "5.0",
+                    "Error",
+                    "10"
+                ],
+                "answer": "5.0"
+            },
+            {
+                "question": "Which collection is ordered, changeable, and allows duplicate members?",
+                "options": [
+                    "List",
+                    "Tuple",
+                    "Set",
+                    "Dictionary"
+                ],
+                "answer": "List"
+            }
+        ]
+    },
+    "World Capitals": {
+        "questions": [
+            {
+                "question": "What is the capital of Pakistan?",
+                "options": [
+                    "Lahore",
+                    "Islamabad",
+                    "Karachi",
+                    "Peshawar"
+                ],
+                "answer": "Islamabad"
+            },
+            {
+                "question": "What is the capital of Japan?",
+                "options": [
+                    "Kyoto",
+                    "Osaka",
+                    "Tokyo",
+                    "Hiroshima"
+                ],
+                "answer": "Tokyo"
+            }
+        ]
+    },
+    "Computer Science": {
+        "questions": [
+            {
+                "question": "What does CPU stand for?",
+                "options": [
+                    "Computer Personal Unit",
+                    "Central Program Unit",
+                    "Central Processing Unit",
+                    "Circuit Processing Unit"
+                ],
+                "answer": "Central Processing Unit"
+            },
+            {
+                "question": "Which of the following is a volatile memory?",
+                "options": [
+                    "ROM",
+                    "RAM",
+                    "SSD",
+                    "Hard Drive"
+                ],
+                "answer": "RAM"
+            },
+            {
+                "question": "What is the binary equivalent of the decimal number 10?",
+                "options": [
+                    "1001",
+                    "1010",
+                    "1100",
+                    "0101"
+                ],
+                "answer": "1010"
+            },
+            {
+                "question": "Which data structure uses the Last-In, First-Out (LIFO) principle?",
+                "options": [
+                    "Queue",
+                    "Stack",
+                    "Linked List",
+                    "Tree"
+                ],
+                "answer": "Stack"
+            },
+            {
+                "question": "HTML is a programming language.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "What is the main function of an Operating System?",
+                "options": [
+                    "To run web browsers",
+                    "To edit text documents",
+                    "To manage computer hardware and software resources",
+                    "To create presentations"
+                ],
+                "answer": "To manage computer hardware and software resources"
+            },
+            {
+                "question": "Which of the following is NOT a network topology?",
+                "options": [
+                    "Star",
+                    "Bus",
+                    "CPU",
+                    "Ring"
+                ],
+                "answer": "CPU"
+            },
+            {
+                "question": "What does SQL stand for?",
+                "options": [
+                    "Strong Question Language",
+                    "Structured Query Language",
+                    "Simple Query Language",
+                    "Sequential Query Language"
+                ],
+                "answer": "Structured Query Language"
+            },
+            {
+                "question": "In Object-Oriented Programming, bundling data and methods that work on that data into a single unit is called what?",
+                "options": [
+                    "Encapsulation",
+                    "Inheritance",
+                    "Polymorphism",
+                    "Abstraction"
+                ],
+                "answer": "Encapsulation"
+            },
+            {
+                "question": "Which of the following translates the entire source code into machine code at once?",
+                "options": [
+                    "An interpreter",
+                    "A compiler",
+                    "A debugger",
+                    "An assembler"
+                ],
+                "answer": "A compiler"
+            },
+            {
+                "question": "What is the purpose of a firewall in a computer network?",
+                "options": [
+                    "To increase internet speed",
+                    "To monitor and filter incoming and outgoing network traffic",
+                    "To store passwords securely",
+                    "To act as a backup for data"
+                ],
+                "answer": "To monitor and filter incoming and outgoing network traffic"
+            },
+            {
+                "question": "Git is a popular version control system.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "Which sorting algorithm has a worst-case time complexity of O(n^2)?",
+                "options": [
+                    "Merge Sort",
+                    "Bubble Sort",
+                    "Heap Sort",
+                    "Tim Sort"
+                ],
+                "answer": "Bubble Sort"
+            },
+            {
+                "question": "What does 'SaaS' stand for in cloud computing?",
+                "options": [
+                    "System as a Service",
+                    "Security as a Service",
+                    "Software as a Service",
+                    "Storage as a Service"
+                ],
+                "answer": "Software as a Service"
+            },
+            {
+                "question": "What is the default port for the HTTP protocol?",
+                "options": [
+                    "443",
+                    "21",
+                    "80",
+                    "22"
+                ],
+                "answer": "80"
+            },
+            {
+                "question": "The process of finding and fixing errors in a program is called what?",
+                "options": [
+                    "Compiling",
+                    "Executing",
+                    "Debugging",
+                    "Deploying"
+                ],
+                "answer": "Debugging"
+            },
+            {
+                "question": "Which of these is a unique identifier for a device on a network?",
+                "options": [
+                    "DNS",
+                    "HTML",
+                    "IP Address",
+                    "HTTP"
+                ],
+                "answer": "IP Address"
+            },
+            {
+                "question": "In databases, what is a primary key?",
+                "options": [
+                    "A unique identifier for a record in a table",
+                    "A key that links to another table",
+                    "The first column of a table",
+                    "A key that can have null values"
+                ],
+                "answer": "A unique identifier for a record in a table"
+            },
+            {
+                "question": "The 'brain' of the computer is the RAM.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "Which data structure uses the First-In, First-Out (FIFO) principle?",
+                "options": [
+                    "Queue",
+                    "Stack",
+                    "Array",
+                    "Hash Table"
+                ],
+                "answer": "Queue"
+            },
+            {
+                "question": "What does DNS stand for?",
+                "options": [
+                    "Digital Network Service",
+                    "Data Naming System",
+                    "Domain Name System",
+                    "Dynamic Network System"
+                ],
+                "answer": "Domain Name System"
+            },
+            {
+                "question": "Which of the following is a high-level programming language?",
+                "options": [
+                    "Assembly Language",
+                    "Machine Code",
+                    "Python",
+                    "Binary Code"
+                ],
+                "answer": "Python"
+            },
+            {
+                "question": "The concept that allows a class to inherit properties from another class is known as?",
+                "options": [
+                    "Encapsulation",
+                    "Inheritance",
+                    "Polymorphism",
+                    "Abstraction"
+                ],
+                "answer": "Inheritance"
+            },
+            {
+                "question": "What is an algorithm?",
+                "options": [
+                    "A type of computer virus",
+                    "A piece of computer hardware",
+                    "A step-by-step procedure for solving a problem",
+                    "A syntax rule in a programming language"
+                ],
+                "answer": "A step-by-step procedure for solving a problem"
+            },
+            {
+                "question": "HTTPS is the secure version of HTTP.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "Which of the following is NOT a characteristic of Big Data (the 3 V's)?",
+                "options": [
+                    "Volume",
+                    "Velocity",
+                    "Viscosity",
+                    "Variety"
+                ],
+                "answer": "Viscosity"
+            },
+            {
+                "question": "What is the file extension for a Cascading Style Sheet file?",
+                "options": [
+                    ".js",
+                    ".html",
+                    ".css",
+                    ".txt"
+                ],
+                "answer": ".css"
+            },
+            {
+                "question": "What does API stand for?",
+                "options": [
+                    "Automated Programming Interface",
+                    "Advanced Protocol Integration",
+                    "Application Programming Interface",
+                    "Abstract Process Interaction"
+                ],
+                "answer": "Application Programming Interface"
+            },
+            {
+                "question": "A bit is the smallest unit of data in a computer.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "Which of the following is a NoSQL database?",
+                "options": [
+                    "MySQL",
+                    "PostgreSQL",
+                    "MongoDB",
+                    "Oracle"
+                ],
+                "answer": "MongoDB"
+            },
+            {
+                "question": "What is the term for a malicious software that disguises itself as a legitimate program?",
+                "options": [
+                    "Trojan Horse",
+                    "Worm",
+                    "Spyware",
+                    "Adware"
+                ],
+                "answer": "Trojan Horse"
+            },
+            {
+                "question": "Which protocol is used to send email?",
+                "options": [
+                    "FTP",
+                    "SMTP",
+                    "HTTP",
+                    "POP3"
+                ],
+                "answer": "SMTP"
+            },
+            {
+                "question": "The complexity of a linear search algorithm is:",
+                "options": [
+                    "O(log n)",
+                    "O(n)",
+                    "O(1)",
+                    "O(n^2)"
+                ],
+                "answer": "O(n)"
+            },
+            {
+                "question": "A collection of 8 bits is called a byte.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "What is 'phishing'?",
+                "options": [
+                    "A method for cooling computer hardware",
+                    "An attempt to acquire sensitive information by masquerading as a trustworthy entity",
+                    "A type of network cable",
+                    "A software development methodology"
+                ],
+                "answer": "An attempt to acquire sensitive information by masquerading as a trustworthy entity"
+            },
+            {
+                "question": "Which company developed the Java programming language?",
+                "options": [
+                    "Microsoft",
+                    "Apple",
+                    "Sun Microsystems",
+                    "IBM"
+                ],
+                "answer": "Sun Microsystems"
+            },
+            {
+                "question": "A program that executes code line by line without prior conversion to machine code is called:",
+                "options": [
+                    "An interpreter",
+                    "A compiler",
+                    "A linker",
+                    "A loader"
+                ],
+                "answer": "An interpreter"
+            },
+            {
+                "question": "A set of rules that governs the communication between computers on a network is called a:",
+                "options": [
+                    "Topology",
+                    "Server",
+                    "Protocol",
+                    "Firewall"
+                ],
+                "answer": "Protocol"
+            },
+            {
+                "question": "Recursion is a method where a function calls another function.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "What does GUI stand for?",
+                "options": [
+                    "General User Input",
+                    "Graphical User Interface",
+                    "Global User Interaction",
+                    "Gaming User Interface"
+                ],
+                "answer": "Graphical User Interface"
+            },
+            {
+                "question": "Which part of the OS interacts directly with the computer hardware?",
+                "options": [
+                    "The Shell",
+                    "The Kernel",
+                    "The File System",
+                    "The User Interface"
+                ],
+                "answer": "The Kernel"
+            },
+            {
+                "question": "In software development, what does the Agile methodology emphasize?",
+                "options": [
+                    "Strict planning and documentation",
+                    "Iterative development and customer collaboration",
+                    "A sequential design process",
+                    "A focus on hardware integration"
+                ],
+                "answer": "Iterative development and customer collaboration"
+            },
+            {
+                "question": "A MAC address is a software-based address.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "What is the output of the logical AND operator if both inputs are true?",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "Which type of computer memory is used to store the BIOS?",
+                "options": [
+                    "ROM",
+                    "RAM",
+                    "Cache",
+                    "Virtual Memory"
+                ],
+                "answer": "ROM"
+            },
+            {
+                "question": "What is polymorphism in OOP?",
+                "options": [
+                    "The ability of an object to take on many forms",
+                    "The process of hiding implementation details",
+                    "The creation of a new class from an existing class",
+                    "The bundling of data and methods together"
+                ],
+                "answer": "The ability of an object to take on many forms"
+            },
+            {
+                "question": "The 'C' in the ACID properties of a database transaction stands for:",
+                "options": [
+                    "Concurrency",
+                    "Consistency",
+                    "Commitment",
+                    "Cardinality"
+                ],
+                "answer": "Consistency"
+            },
+            {
+                "question": "Linux is a proprietary operating system.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "Which of the following languages is primarily used for client-side web scripting?",
+                "options": [
+                    "PHP",
+                    "JavaScript",
+                    "Python",
+                    "Ruby"
+                ],
+                "answer": "JavaScript"
+            },
+            {
+                "question": "What is a 'bug' in the context of computer science?",
+                "options": [
+                    "An error or flaw in a computer program",
+                    "A type of microchip",
+                    "A security feature",
+                    "A form of user input"
+                ],
+                "answer": "An error or flaw in a computer program"
+            }
+        ]
+    }
+}
