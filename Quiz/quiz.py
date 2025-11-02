@@ -260,7 +260,7 @@ class MainMenuFrame(ctk.CTkFrame):
         self.quiz_cards.clear()
         for i, quiz_title in enumerate(QUIZZES.keys()):
             row, col = divmod(i, self.num_columns)
-            card = ctk.CTkButton(self.scrollable_frame, text=quiz_title, height=140, font=self.controller.FONTS["h2"], border_width=0, border_color="#3498DB", command=lambda q=quiz_title: self.controller.show_frame("QuizFrame", quiz_title=q))
+            card = ctk.CTkButton(self.scrollable_frame, text=quiz_title, height=140, font=self.controller.FONTS["h2"], border_width=0, border_color="#3498DB", command=lambda q=quiz_title: self.open_practice_dialog(q))
             card.grid(row=row, column=col, padx=10, pady=10, sticky="nsew")
             self.scrollable_frame.grid_columnconfigure(col, weight=1)
             card.bind("<Enter>", lambda e, index=i: self.set_focused_card(index))
@@ -283,6 +283,10 @@ class MainMenuFrame(ctk.CTkFrame):
 
     def activate_focused_card(self, event=None):
         if self.quiz_cards and self.focused_card_index != -1: self.quiz_cards[self.focused_card_index].invoke()
+
+    def open_practice_dialog(self, quiz_title):
+        PracticeSelectionDialog(self, "Practice Options", quiz_title, self.controller, self.controller.FONTS)
+
     def navigate_up(self, e): self.navigate_grid(-1, 0)
     def navigate_down(self, e): self.navigate_grid(1, 0)
     def navigate_left(self, e): self.navigate_grid(0, -1)

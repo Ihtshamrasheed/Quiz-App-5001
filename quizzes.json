@@ -1,0 +1,50 @@
+{
+    "Python Basics": {
+        "questions": [
+            {
+                "question": "What is the output of `print(2 ** 3)`?",
+                "options": [
+                    "6",
+                    "8",
+                    "9",
+                    "12"
+                ],
+                "answer": "8"
+            },
+            {
+                "question": "Which keyword is used to define a function in Python?",
+                "options": [
+                    "func",
+                    "def",
+                    "function",
+                    "define"
+                ],
+                "answer": "def"
+            }
+        ]
+    },
+    "World Capitals": {
+        "questions": [
+            {
+                "question": "What is the capital of Pakistan?",
+                "options": [
+                    "Lahore",
+                    "Islamabad",
+                    "Karachi",
+                    "Peshawar"
+                ],
+                "answer": "Islamabad"
+            },
+            {
+                "question": "What is the capital of Japan?",
+                "options": [
+                    "Kyoto",
+                    "Osaka",
+                    "Tokyo",
+                    "Hiroshima"
+                ],
+                "answer": "Tokyo"
+            }
+        ]
+    }
+}
